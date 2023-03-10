@@ -4,6 +4,7 @@ Gerrit has support for Large File Storage. To use this:
 ```bash
 git clone ssh://review.lineageos.org/LineageOS/All-Projects
 cd All-Projects
+git fetch origin refs/meta/config; git checkout FETCH_HEAD
 <make your changes>
 git add lfs.config
 git commit -m "Add <project> to LFS"
