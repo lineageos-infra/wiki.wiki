@@ -26,3 +26,7 @@ git lfs track "*.apk"
     url = "https://review.lineageos.org/LineageOS/<your repo>.git/info/lfs"
     pushurl = "ssh://review.lineageos.org/LineageOS/<your repo>.git"
 ```
+
+# Owner code review
+
+Gerrit currently requires someone who isn't the change owner to +2 changes. This is implemented via inheritance from the Lineage-11.0-Projects project, with a block on -2..2 for Change Owners. Blocking [-2..2] allows (-1..1), blocking [2..2] allows (-2..2). You can't -2 your own changes, sorry please move them to a draft. 
