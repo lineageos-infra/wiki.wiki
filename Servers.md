@@ -1,6 +1,6 @@
 All of these should be available via `tailscale ssh root@` for anyone who has membership in this organization
 
-- agrippa:
+- agrippa/iktinos/kallikrates:
   - acc.umu.se build host
 - blob:
   - blob storage, used for builds (servers upload here, signing downloads from here)
@@ -13,10 +13,6 @@ All of these should be available via `tailscale ssh root@` for anyone who has me
 - gourd:
   - mirror, mirror-sync, mirrorbits, mirrorbits-api
   - most are systemd, mirrorbits-api is docker
-- iktinos:
-  - acc.umu.se build host
-- kallikrates:
-  - acc.umu.se build host
 - lists:
   - mailing list setup
 - mail:
